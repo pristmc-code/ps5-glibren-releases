@@ -1,8 +1,8 @@
 {
-  "versao": "0.9.72-teste",
-  "notas": "Pagina Payloads: novo item Disk Space Analyzer (igorwojda/ps5-disk-space-analyzer, GPL-3.0), acompanhado pelo GitHub com SHA-256. Mostra para onde foi o espaco dos discos (interno, M.2 e USB), o tamanho real de cada jogo e os maiores arquivos, pela aba Midia ou pela porta 8833. Aviso na pagina: beta; apagar desinstala jogos e mexe na lista do PS5; nao usar durante a Fila PKG.",
+  "versao": "0.9.73-teste",
+  "notas": "Diagnostico: passa a levar o log do nosso payload de teste desliga-pad (/data/desliga-pad.log), que tenta desligar os controles reais sem ptrace e sem mudar credenciais. Nada mais mudou.",
   "tamanho": 2378288,
-  "sha256": "97ae85685c9e92453670880321634964f207205c17d2529a50a6b359d5da85fe",
-  "commit": "bcebc3138dabb19c2aeea9894e3fce6be7a2b06f",
-  "commit_fonte": "4cf3bd931189dc6249720cd6e369ac230b866832"
+  "sha256": "63260f9c95d313674198357947e5d7b11b1a7a257f8a64c8e5020e7e24322c8b",
+  "commit": "b82bdbcb41e7659442cc7a959d4d6056be9aa8f6",
+  "commit_fonte": "c568d4e0d172d0244cac6699e7814567ef1b9ef7"
 }
