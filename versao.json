@@ -1,8 +1,8 @@
 {
-  "versao": "0.9.73-teste",
-  "notas": "Diagnostico: passa a levar o log do nosso payload de teste desliga-pad (/data/desliga-pad.log), que tenta desligar os controles reais sem ptrace e sem mudar credenciais. Nada mais mudou.",
-  "tamanho": 2378288,
-  "sha256": "63260f9c95d313674198357947e5d7b11b1a7a257f8a64c8e5020e7e24322c8b",
-  "commit": "b82bdbcb41e7659442cc7a959d4d6056be9aa8f6",
-  "commit_fonte": "c568d4e0d172d0244cac6699e7814567ef1b9ef7"
+  "versao": "0.9.74-teste",
+  "notas": "Pagina Payloads: o Disk Space Analyzer volta a baixar (aceita ate 16 MB; as versoes novas tem 11,7 MB). Novos: ps5-signal (luz frontal; painel para deixar a luz apagada ou a do sistema, sem musica no inicio) e o nosso payload de teste desliga-pad (listar e desligar controles). Nada testado no PS5.",
+  "tamanho": 2632344,
+  "sha256": "305e92026c8e36237240c2bcd621c497c2768da26781a4604508996492b268db",
+  "commit": "ee1a502aecbbeae1a6434e9061f52eeac489f410",
+  "commit_fonte": "b45bff67ec9d852884f5fe178d83af06e11247ff"
 }
