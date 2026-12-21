@@ -1,8 +1,8 @@
 {
-  "versao": "0.9.76-teste",
-  "notas": "Fila PKG: o jogo so e movido depois que a conversao deu certo; conversao com erro deixa os arquivos onde estao (Repetir tenta de novo)",
-  "tamanho": 2661048,
-  "sha256": "35562be44a86d8b383e3e7bc24423b40a1993cfb942fd808a8f74b183ce7003d",
-  "commit": "0b3e227c9f8b2b1ee2ac8c8848ea7bb3e820994e",
-  "commit_fonte": "7c20afacd7f07536d0e3e8cb0588b31da6bfe0c4"
+  "versao": "0.9.77-teste",
+  "notas": "Revisao completa do codigo: a Fila PKG nao apaga mais a unica copia quando origem e destino sao o mesmo arquivo, nao confunde update com o jogo e tenta de novo se o Dump Forge reiniciar; cheat .xml invalido nao derruba mais; Desfazer da bateria corrigido; nomes com quebra de linha recusados; gravacoes mais seguras",
+  "tamanho": 2661824,
+  "sha256": "0a8115a5ef3754806a522dd2d70ace8307ea1f8c7ebfa69aae6d493c3bf454bb",
+  "commit": "180ffdc7c1125943185de5a52a956d0edc7154a7",
+  "commit_fonte": "73bb28379121eef24920b693d3ed60709c1f1f2f"
 }
