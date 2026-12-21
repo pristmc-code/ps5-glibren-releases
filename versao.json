@@ -1,8 +1,8 @@
 {
-  "versao": "0.9.75-teste",
-  "notas": "Dump Forge 0.7.0: Converter aceita jogo de PS4 (sem zstd/LZ4), botao Juntar os 2 (update + jogo de PS4 ou PS5, ou .pkg de update de PS5 so com o que mudou), aviso e botao Soltar a fila quando o Dump Forge esta em espera; Fila PKG converte jogo de PS4 do .exfat para .pkg. Nao testado no PS5.",
-  "tamanho": 2660680,
-  "sha256": "9c2e687a1e38233199d883b245f4a03a906fe27b53257e20f9b429ce79781e07",
-  "commit": "44bc4f4ebfb7c476d326af4ca8e709bffdacf8e4",
-  "commit_fonte": "82fb4d8b3fee22a7189718d547cf83c91519a77e"
+  "versao": "0.9.76-teste",
+  "notas": "Fila PKG: o jogo so e movido depois que a conversao deu certo; conversao com erro deixa os arquivos onde estao (Repetir tenta de novo)",
+  "tamanho": 2661048,
+  "sha256": "35562be44a86d8b383e3e7bc24423b40a1993cfb942fd808a8f74b183ce7003d",
+  "commit": "0b3e227c9f8b2b1ee2ac8c8848ea7bb3e820994e",
+  "commit_fonte": "7c20afacd7f07536d0e3e8cb0588b31da6bfe0c4"
 }
